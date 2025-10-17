@@ -1,0 +1,416 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu+Condensed&display=swap");
+*{
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+&::selection{
+    color:white;
+    background-color: rebeccapurple;
+}
+}
+body{
+    background-color: #fff7e0;
+    font-family: "Ubuntu Condensed", sans-serif;
+}
+:root{
+    ---lightmode-bg: #fff7e0;
+    ---lightmode-asidebg: #ffe7e8;
+    ---lightmode-txt: #d9730d;
+}
+.aside-box{
+    margin: 50px 50px 50px 20px;
+    padding: 3rem;
+   position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 250px;
+  height: 90%;
+  border-radius: 15px;
+  background: var(---lightmode-asidebg);
+  overflow: hidden;
+}
+.card-top{
+     position: inherit;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 250px;
+    height: 80px;
+    background: #c14c8a;
+    animation: card-top 1.5s;
+}
+.avatar{
+    position: absolute;
+    margin: auto;
+    top: 40px;
+    right: 0;
+    left: 0;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: white;
+    overflow: hidden;
+    animation: mvTop 1.5s;
+}
+img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      zoom: 200%;
+    }
+    .name{
+    position: absolute;
+    margin: auto;
+    top: -200px;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: inherit;
+    height: 40px;
+    text-align: center;
+}
+h5 {
+      position: absolute;
+      margin: -10px auto;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      color: black;
+      width: 40px;
+    }
+    .button {
+    position: absolute;
+    margin: auto;
+    padding: 8px;
+    top: -80px;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: inherit;
+    height: 40px;
+    text-align: center;
+    outline: none;
+    a {
+      padding: 5px 20px;
+      border-radius: 10px;
+      color: black;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      font-size: 12px;
+      &:hover {
+        color: white;
+        background: #c14c8a;
+      }
+    }
+  }
+  .info{
+    display: flex;
+    gap: 2rem;
+    position: absolute;
+    margin: auto;
+    top: 0px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    width: fit-content;
+    height: 10px;
+  }
+    .info h6{
+        color: #c14c8a;
+        font-size: 12px;
+    }
+    .info p{
+        font-size: 12px;
+    }
+    .ds-skill {
+    position: absolute;
+    margin: auto;
+    top: 300px;
+    bottom: 10px;
+    right: 0;
+    left: 0;
+    width: 200px;
+    height: 100px;
+    animation: mvBottom 1.5s;
+    h6 {
+      margin-bottom: 5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #c14c8a;
+    }
+    .skill {
+      h6 {
+        font-weight: 400;
+        font-size: 8px;
+        letter-spacing: 0.05em;
+        margin: 4px 0;
+        color: black;
+      }
+      .fab {
+        color: #c14c8a;
+        font-size: 16px;
+      }
+      .bar {
+        height: 5px;
+        background: #c14c8a;
+        text-align: right;
+        p {
+          color: black;
+          font-size: 8px;
+          padding-top: 5px;
+          animation: fadeIn 5s;
+        }
+      }
+      .bar-html {
+        width: 95%;
+        animation: htmlSkill 1s;
+        animation-delay: .4s;
+      }
+      .bar-css {
+        width: 80%;
+        animation: cssSkill 2s;
+        animation-delay: .4s;
+      }
+      .bar-js {
+        width: 75%;
+        animation: jsSkill 3s;
+        animation-delay: .4s;
+      }
+    }
+  }
+@keyframes htmlSkill {
+  0% {width: 0;}
+  100% {width: 95%;}
+}
+
+@keyframes cssSkill {
+  0% {width: 0;}
+  100% {width: 90%;}
+}
+
+@keyframes jsSkill {
+  0% {width: 0;}
+  100% {width: 75%;}
+}
+
+@keyframes mvBottom {
+  0% {bottom: -150px;}
+  100% {bottom: 10px;}
+}
+
+@keyframes mvTop {
+  0% {top: -150px;}
+  100% {top: 40px;}
+}
+
+@keyframes dsTop {
+  0% {top: -150px;}
+  100% {top: 0;}
+}
+.profile{
+    background-color: var(---lightmode-asidebg);
+    margin: auto;
+    margin-top: 10rem;
+    width: 50%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+}
+.me-core{
+    top: 0;
+}
+.me{
+    top: 170px;
+    position: absolute;
+    margin: auto;
+    right: 0;
+    left: 0;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: white;
+    overflow: hidden;
+}
+.social{
+    display: flex;
+    margin-top: 12rem;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+/* Responsive styles starting from 768px */
+@media (max-width: 1024px) {
+  .aside-box {
+    margin: 30px 30px 30px 15px;
+    width: 220px;
+    padding: 2.5rem;
+  }
+  
+  .card-top {
+    width: 220px;
+  }
+  
+  .profile {
+    width: 45%;
+    margin-top: 8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+  
+  .aside-box {
+    position: relative;
+    width: 100%;
+    height: 32rem;
+    margin: 0 auto 30px;
+    max-width: 400px;
+    padding: 2rem;
+  }
+  
+  .card-top {
+    position: absolute;
+    width: 100%;
+    left: 0;
+  }
+  
+  .avatar {
+    position: relative;
+    top: 20px;
+    margin: 0 auto;
+  }
+  
+  .name {
+    position: relative;
+    top: 10px;
+    margin: 0 auto;
+  }
+  
+  .button {
+    position: relative;
+    top: 30px;
+    margin: 0 auto;
+  }
+  
+  .info {
+    position: relative;
+    top: 20px;
+    margin: 0 auto;
+    justify-content: space-around;
+    width: 100%;
+  }
+  
+  .ds-skill {
+    position: relative;
+    top: 85px;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .profile {
+    display: block;
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    margin: 2rem auto 0;
+    height: auto;
+    min-height: 300px;
+    padding: 2rem;
+  }
+  
+  .me {
+    position: relative;
+    top: 0;
+    margin: 0 auto 20px;
+  }
+  
+  .social {
+    margin-top: 6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .aside-box {
+    padding: 1.5rem;
+    margin-bottom: 20px;
+  }
+  
+  .avatar, .me {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .info {
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  .info h6, .info p {
+    font-size: 11px;
+  }
+  
+  .button a {
+    font-size: 11px;
+    padding: 4px 15px;
+  }
+  
+  .ds-skill {
+    width: 100%;
+  }
+  
+  .ds-skill h6 {
+    font-size: 14px;
+  }
+  
+  .skill h6 {
+    font-size: 10px;
+  }
+  
+  .profile {
+    padding: 1.5rem;
+    min-height: 250px;
+  }
+  
+  .social {
+    margin-top: 5rem;
+    gap: 0.8rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .aside-box {
+    padding: 1rem;
+  }
+  
+  .avatar, .me {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .button a {
+    font-size: 10px;
+    padding: 3px 12px;
+  }
+  
+  .info {
+    gap: 0.8rem;
+  }
+  
+  .info h6, .info p {
+    font-size: 10px;
+  }
+  
+  .profile {
+    padding: 1rem;
+  }
+  .social{
+    margin-top: 7rem;
+  }
+}
