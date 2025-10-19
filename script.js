@@ -23,9 +23,9 @@ const follow = () => {
 
 //
 const timeEl= document.querySelector("[data-test-id='test-usertime']");
-timeEl.textContent= `${Date.now()} milliseconds since January 1, 1970`;
+timeEl.textContent= `${Date.now()} milliseconds since October 16, 2025`;
 setInterval(()=>{
-  timeEl.textContent= `${Date.now()} milliseconds since January 1, 1970`;
+  timeEl.textContent= `${Date.now()} milliseconds since October 16, 2025`;
 }, 1000);
 timeEl.style.fontSize= "0.8rem";
 timeEl.style.color= "grey";

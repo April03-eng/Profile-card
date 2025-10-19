@@ -11,16 +11,18 @@
 <body>
     <main>
         <aside>
-            <div data-test-id="test-aside-box" class="aside-box" tabindex=0>
-                <div data-test-id="test-card" class="card-top"></div>
-                    <div data-test-id="test-avatar-box" class="avatar">
-                            <img src="/avatarr.jpg" alt="an avatar image" data-test-id="test-user-avatar">
+            <div data-testid="test-aside-box" class="aside-box">
+                <div data-testid="test-card" class="card-top"></div>
+                    <div data-testid="test-avatar-box" >
+                        <figure class="avatar">
+                            <img src="/avatarr.jpg" alt="an avatar image" data-testid="test-user-avatar">
+                        </figure>
                     </div>
-                    <div class="name"><p>Adewemimo Adefunmbi</p>
+                    <div class="name" data-testid="test-user-name"><h2 aria-label="name">Adewemimo Adefunmbi</h2>
                         <h5 title="Followers"><i class="fas fa-users"></i> <span class="followers">100</span></h5>
                     </div>
-                    <div class="button">
-                        <a href="#" class="btn" onmousedown="follow();">Follow <i class="fas fa-user-plus"></i></a>
+                    <div class="button" data-testid="test-user-follow">
+                        <a href="#" class="btn" onmousedown="follow();" tabindex="0">Follow <i class="fas fa-user-plus"></i></a>
                     </div>
                     <div class="info">
                         <div>
@@ -60,19 +62,49 @@
             </div>
         </aside>
         <section>
-            <div class="profile" tabindex=0>
-                <div class="me">
-                    <img src="/avatarr.jpg" alt="image of me" data-test-id="test-user-avatar">
+            <div class="profile" data-testid="test-profile-box">
+                <div data-testid="test-user-avatar">
+                    <figure class="me">
+                        <img src="/avatarr.jpg" alt="image of me" data-test-id="test-user-avatar">
+                    </figure>
                 </div>
                 <div class="name me-core">
-                    <p>Adewemimo Adefunmbi</p>
+                    <h2>Adewemimo Adefunmbi</h2>
                     <p>Frontend Developer || Christain || Anime fan || Olivia Rodrigo stan || Problem Solver</p>
+                    <div class="hobbies">
+                        <section>
+                            <div class="likes">
+                                <p>Likes:</p>
+                                <ul>
+                                    <li>Fixing a bug in my code</li>
+                                    <li>Watching anime</li>
+                                    <li>Reading the Bible</li>
+                                    <li>Reading and Writing</li>
+                                    <li>Creating Content</li>
+                                </ul>
+                            </div>
+                        </section>
+                        <section>
+                            <div class="dislikes">
+                                <p>Dislikes:</p>
+                                <ul>
+                                    <li>Doing chores</li>
+                                    <li>Waking up early</li>
+                                    <li>Being broke</li>
+                                    <li>Having a bad day</li>
+                                    <li>Falling Sick</li>
+                                </ul>
+                            </div>
+                        </section>
+                    </div>
                     <p data-test-id="test-usertime"></p>
                 </div>
-                <div class="social">
-                    <a href="https://github.com/April03-eng" target="_blank"><i class="fa-brands fa-github fa-2xl" style="color: #c14c8a;"></i></a>
-                    <a href="https://www.instagram.com/girl.sloveblack?igsh=ZjA1NzFxM3Y1eHBw" target="_blank"><i class="fa-brands fa-instagram fa-2xl" style="color: #c14c8a;"></i></a>
-                    <a href="https://www.linkedin.com/in/amarachukwu-adewemimo-6a6183374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fa-brands fa-linkedin fa-2xl" style="color: #c14c8a;"></i></a>
+                <div class="social" tabindex="0" data-testid="test-user-socials">
+                    <ul>
+                        <a href="https://github.com/April03-eng" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github fa-2xl" style="color: #c14c8a;"></i></a>
+                    <a href="https://www.instagram.com/girl.sloveblack?igsh=ZjA1NzFxM3Y1eHBw" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram fa-2xl" style="color: #c14c8a;"></i></a>
+                    <a href="https://www.linkedin.com/in/amarachukwu-adewemimo-6a6183374?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin fa-2xl" style="color: #c14c8a;"></i></a>
+                    </ul>
                 </div>
             </div>
         </section>
