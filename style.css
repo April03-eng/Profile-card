@@ -209,16 +209,18 @@ h5 {
   0% {top: -150px;}
   100% {top: 0;}
 }
-.profile{
+.profile {
     background-color: var(---lightmode-asidebg);
     margin: auto;
     margin-top: 5rem;
     width: 50%;
     min-height: 85vh;
-    display: flex;
-    justify-content: center;
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between; 
     align-items: center;
     border-radius: 15px;
+    padding: 2rem 1rem; 
 }
 .me-core{
     top: -110px;
@@ -253,8 +255,10 @@ h5 {
     gap: 0.5rem;
     justify-content: center;
 }
-p.nav{
-  margin-top: 29rem;
+.nav {
+    text-align: center; 
+    margin: 0; 
+    padding-bottom: 2rem;
 
   a{
     color: #c14c8a;
