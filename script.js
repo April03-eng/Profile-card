@@ -29,3 +29,68 @@ setInterval(()=>{
 }, 1000);
 timeEl.style.fontSize= "0.8rem";
 timeEl.style.color= "grey";
+
+//form validation
+const form= document.getElementById("contact-form")
+const successMsg= document.getElementById('success-message')
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault()
+  let isValid= true
+
+  document.querySelectorAll(".error").forEach(el => {
+    el.textContent=""
+  });
+  document.querySelectorAll("input, textarea").forEach(el=>{
+    el.classList.remove("valid", "invalid")
+  })
+
+  const nameInput= document.getElementById("fullname")
+  const name= nameInput.value.trim()
+  if(!name || name.length < 3){
+    document.querySelector("#name-error").textContent= "Name is required!"
+    nameInput.classList.add("invalid")
+    isValid= false
+  }else{
+    nameInput.classList.add("valid")
+  }
+
+  const emailInput= document.getElementById("email")
+  const email= emailInput.value.trim()
+  const emailPatten= /^[^@\s]+@[^@\s+]\.[^@\s]+$/
+  if(!email || !emailPatten.test(email)){
+    document.querySelector('#email-error').textContent= "Enter a valid email"
+    emailInput.classList.add("invalid")
+    isValid= false
+  }else{
+    emailInput.classList.add("valid")
+  }
+
+  const subjInput= document.getElementById("subject")
+  const subject= subjInput.value.trim()
+  if(!subject || subject.length < 3){
+    document.querySelector('#subject-error').textContent= "Subject is required"
+    subjInput.classList.add("invalid")
+    isValid= false
+  }else{
+    subjInput.classList.add("valid")
+  }
+
+  const mssgInput= document.getElementById("message")
+  const message= mssgInput.value.trim()
+  if(!message || message.length < 10){
+    document.querySelector('#message-error').textContent= "Message must be at least 10 characters!"
+    mssgInput.classList.add("invalid")
+    isValid= false
+  }else{
+    mssgInput.classList.add("valid")
+  }
+
+  if(isValid){
+    successMsg.style.display= "block"
+    form.reset()
+    document.querySelectorAll("input, textarea").forEach(el =>{
+      el.classList.remove("valid")
+    })
+  }
+})

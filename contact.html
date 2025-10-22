@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact me</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="avatarr.jpg" type="image/x-icon">
+</head>
+<body>
+    <main data-testid="test-contact-page">
+        <section>
+            <div class="form">
+                <h1>Reach Me</h1>
+                <p>Want more information or collaboration? Leave a message</p>
+               <form id="contact-form" action="/">
+                    <label for="fullname">Full name</label>
+                    <input type="text" id="fullname" data-testid="test-contact-name" tabindex="0" aria-describedby="name-error" autocomplete="off" placeholder="John Doe">
+                    <span data-testid="test-contact-error-name" id="name-error" class="error"></span>
+
+                    <label for="email">Your email</label>
+                    <input type="text" id="email" data-testid="test-contact-email" tabindex="0" aria-describedby="email-error" autocomplete="off" placeholder="yourname@example.com">
+                    <span data-testid="test-contact-error-email" id="email-error" class="error"></span>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" data-testid="test-contact-subject" tabindex="0" aria-describedby="subject-error" autocomplete="off">
+                    <span data-testid="test-contact-error-subject" id="subject-error" class="error"></span>
+
+                    <label for="message">Your message</label>
+                    <textarea id="message" data-testid="test-contact-message" tabindex="0" aria-describedby="message-error" autocomplete="off"></textarea>
+                    <span data-testid="test-contact-error-message" id="message-error" class="error"></span>
+
+                    <button type="submit" data-testid="test-contact-submit">Send message</button>
+                    <p data-testid="test-contact-success" class="success" id="success-message" style="display: none;">Thank you so much for dropping a message :) we will get back to you when we can. cheers!</p>
+               </form>
+                <p>
+                    Get to know about <a href="about.html">me</a> or visit my <a href="index.html">profile</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+
+    <script src="contact.js"></script>
+</body>
+</html>
